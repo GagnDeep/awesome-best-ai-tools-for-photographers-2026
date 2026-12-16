@@ -318,7 +318,7 @@ Only 4 clearly relevant, verified GitHub repositories met the bar here. That is 
 ---
 
 ### Cleanup, Inpainting, And Creative Edits
-Only 4 clearly relevant, verified GitHub repositories met the bar here without drifting into generic AI art tooling. This is another honest gap.
+Only 5 clearly relevant, verified GitHub repositories met the bar here without drifting into generic AI art tooling. This is another honest gap.
 
 #### [IOPaint](https://github.com/Sanster/IOPaint)
 > **Description:** IOPaint is one of the most practical self-hosted image cleanup tools on GitHub. The README centers on erasing unwanted objects, defects, watermarks, and people, while also supporting inpainting and outpainting through multiple AI models and desktop-friendly installation paths. For photographers, that maps directly to everyday retouching tasks like removing distractions from travel, product, real estate, or portrait work. It is archived, but still very usable as a local open-source cleanup app. GitHub metadata checked: about 22.6k stars, Python as the primary language, license listed on GitHub, and the repository was archived on August 13, 2025.
@@ -369,6 +369,19 @@ Only 4 clearly relevant, verified GitHub repositories met the bar here without d
 - **Last Commit:** October 19, 2024
 - **Category:** colorization, restoration, archival workflows
 - **Best for:** Colorizing and reviving scanned vintage or family photographs
+
+---
+
+#### [Orkas](https://github.com/Orkas-AI/Orkas)
+> **Description:** Orkas is an MIT-licensed, local-first desktop workspace that includes ImageStudio. Product photographers can work from a supplied shot and a delivery brief to prepare crops and reference-guided image variants for review. Reference-guided edits use a configured image service. GitHub metadata checked on December 17, 2026 (China Standard Time): 6,628 stars, JavaScript as the primary language, and the latest visible commit dated December 15, 2026 (UTC).
+
+- **GitHub:** [github.com/Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)
+- **Stars:** 6,628 ⭐
+- **Language:** JavaScript
+- **License:** MIT
+- **Last Commit:** December 15, 2026
+- **Category:** reference-guided editing, product photography variants
+- **Best for:** Adapting an approved product photo into draft crops and image variants for client review
 
 ---
 
